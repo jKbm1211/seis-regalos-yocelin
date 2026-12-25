@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10112c">
+  <meta name="description" content="Una pequeña Navidad hecha con cariño para Yocelin Jade.">
+  <title>Seis regalos, un solo sentimiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <main id="app" class="app-shell">
+    <section id="welcome" class="welcome screen active" aria-labelledby="welcome-title">
+      <div class="welcome-stars" aria-hidden="true"><i>✦</i><i>✧</i><i>·</i><i>✦</i><i>✧</i></div>
+      <div class="welcome-card">
+        <div class="eyebrow"><span class="tiny-star">✦</span> Una Navidad hecha para ti <span class="tiny-star">✦</span></div>
+        <h1 id="welcome-title">Para <em>Yocelin Jade</em></h1>
+        <div class="gold-rule"><span>♡</span></div>
+        <p id="welcome-copy"></p>
+        <button id="enter-btn" class="primary-button">Descubre tus regalos <span>→</span></button>
+        <div class="welcome-foot">con cariño, bajo el mismo cielo <span>✧</span></div>
+      </div>
+      <div class="welcome-moon" aria-hidden="true"></div>
+    </section>
+
+    <section id="tree-screen" class="tree-screen screen" aria-label="Escenario navideño">
+      <header class="topbar">
+        <div class="brand-mark"><span>✦</span> una pequeña Navidad</div>
+        <button id="music-toggle" class="music-button" aria-pressed="false"><span class="music-icon">♫</span><span id="music-label">Música: apagada</span></button>
+      </header>
+      <div class="scene-heading">
+        <div class="eyebrow">Para Yocelin Jade</div>
+        <h2>Seis regalos, <em>un solo sentimiento</em></h2>
+        <p>Elige una cajita. Cada una guarda un pedacito de esta Navidad.</p>
+      </div>
+      <div class="progress-line"><span id="gift-count">0</span><span class="progress-slash">/</span> 6 regalos descubiertos <div class="progress-track"><i id="progress-fill"></i></div></div>
+      <div class="tree-stage">
+        <div class="moon" aria-hidden="true"><span></span></div>
+        <div class="tree-wrap" aria-label="Árbol de Navidad iluminado">
+          <div class="tree-star">✦</div>
+          <div class="tree tree-one"></div><div class="tree tree-two"></div><div class="tree tree-three"></div>
+          <div class="tree-trunk"></div>
+          <span class="ornament o1">●</span><span class="ornament o2">●</span><span class="ornament o3">●</span><span class="ornament o4">●</span><span class="ornament o5">●</span>
+          <span class="tree-light l1">·</span><span class="tree-light l2">·</span><span class="tree-light l3">·</span><span class="tree-light l4">·</span><span class="tree-light l5">·</span><span class="tree-light l6">·</span>
+        </div>
+        <div class="ground-glow"></div>
+        <div id="gift-row" class="gift-row" aria-label="Seis regalos"></div>
+      </div>
+      <footer class="tree-footer"><span>✧</span> Tómate tu tiempo, la magia no tiene prisa <span>✧</span></footer>
+    </section>
+
+    <section id="gift-screen" class="gift-screen screen" aria-live="polite">
+      <button id="back-btn" class="back-button"><span>←</span> Volver al árbol</button>
+      <div id="gift-content" class="gift-content"></div>
+    </section>
+  </main>
+  <audio id="gift-audio" preload="none"></audio>
+  <audio id="toggle-audio" preload="none"></audio>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
