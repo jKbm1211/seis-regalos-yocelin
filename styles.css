@@ -519,4 +519,9 @@ body.screen-locked {
   #tree-screen .gift-row > .gift.opened { border-color: #f5d68b; }
   #tree-screen .gift-row > .gift.opened .gift-check { display: none !important; }
   #tree-screen .gift-row > .gift.locked { opacity: .86; }
+}@media (max-width: 700px) {
+  #welcome #enter-btn { position:absolute; left:50%; top:43%; transform:translate(-50%,-50%); }
+  #tree-screen .gift-row { inset:76% 8px auto; gap:4px; }
+  #tree-screen .gift-row > .gift { height:44px; }
+  #tree-screen .gift-row > .gift .gift-label { font-size:clamp(9px,2.6vw,10px); font-weight:600; }
 }
