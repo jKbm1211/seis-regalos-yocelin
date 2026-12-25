@@ -525,3 +525,10 @@ body.screen-locked {
   #tree-screen .gift-row > .gift { height:44px; }
   #tree-screen .gift-row > .gift .gift-label { font-size:clamp(9px,2.6vw,10px); font-weight:600; }
 }
+@media (max-width: 700px) {
+  #tree-screen .topbar { display:block !important; position:absolute; z-index:9; inset:12px 12px auto; height:auto; padding:0; border:0; }
+  #tree-screen .brand-mark { display:none !important; }
+  #tree-screen .music-button { position:absolute; top:0; right:0; padding:7px 9px; border-color:#f4c8ff75; background:#21103ee8; font-size:9px; }
+  #tree-screen .progress-line { display:flex !important; position:absolute; z-index:9; top:15px; left:12px; justify-content:flex-start; gap:5px; margin:0; font-size:9px; white-space:nowrap; }
+  #tree-screen .progress-track { width:34px; margin-left:3px; }
+}
