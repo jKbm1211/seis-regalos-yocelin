@@ -532,3 +532,25 @@ body.screen-locked {
   #tree-screen .progress-line { display:flex !important; position:absolute; z-index:9; top:15px; left:12px; justify-content:flex-start; gap:5px; margin:0; font-size:9px; white-space:nowrap; }
   #tree-screen .progress-track { width:34px; margin-left:3px; }
 }
+
+/* Mobile: keep gift scenes centered in one screen and make gift choices easy to read. */
+@media (max-width: 700px) {
+  html, body { width:100%; height:100%; min-height:0; overflow:hidden !important; overscroll-behavior:none; }
+  #gift-screen { position:fixed !important; inset:0 !important; z-index:20; width:100%; height:100vh; height:100dvh; min-height:0; max-height:100dvh; overflow:hidden; display:flex; flex-direction:column; gap:10px; padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom)); }
+  #gift-screen .back-button { flex:0 0 auto; align-self:flex-start; margin:0; padding:8px 13px; font-size:12px; }
+  #gift-screen .gift-content { flex:1 1 auto; min-height:0; height:auto; max-height:none; width:100%; display:grid; place-items:center; overflow:hidden; }
+  #gift-screen .gift-scene { width:100%; max-width:560px; max-height:100%; height:auto; overflow:hidden; padding:14px 12px; border-radius:18px; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  #gift-screen .scene-eyebrow { font-size:9px; }
+  #gift-screen .gift-scene h2 { margin:7px 0 4px; font-size:clamp(25px,7vw,34px); line-height:1.12; text-wrap:balance; }
+  #gift-screen .scene-subtitle { margin:0; font-size:11px; }
+  #gift-screen .scene-art { width:100%; min-height:0; max-height:100%; margin:12px auto 0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; }
+  #gift-screen .scene-message, #gift-screen .final-wish, #gift-screen .reason-card { max-width:100%; margin:8px auto 0; font-size:13px; line-height:1.5; }
+  #gift-screen .flower-image-frame { width:min(58vw,230px); flex:0 0 auto; }
+  #gift-screen .moon-image-frame { width:100%; max-height:44dvh; margin:0 auto; display:flex; align-items:center; justify-content:center; }
+  #gift-screen .moon-gift-image { width:auto; height:auto; max-width:100%; max-height:44dvh; object-fit:contain; margin-inline:auto; }
+  #gift-screen .text-button { margin-top:8px; font-size:11px; padding:7px 3px; }
+  #gift-screen .completion-note { margin-top:10px; font-size:9px; }
+  #tree-screen .gift-row { position:absolute; z-index:8; top:50%; right:12px; left:auto; bottom:auto; width:min(48vw,180px); height:auto; display:flex; flex-direction:column; align-items:stretch; justify-content:center; gap:8px; transform:translateY(-50%); }
+  #tree-screen .gift-row > .gift { width:100%; height:42px; min-height:42px; border-radius:14px; border:1px solid #f4c8ffd0; background:#21103ef2; box-shadow:0 4px 16px #13051fba; }
+  #tree-screen .gift-row > .gift .gift-label { width:100%; height:100%; padding:0 8px; font-size:12px; font-weight:600; line-height:1.1; white-space:nowrap; }
+}
