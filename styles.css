@@ -554,3 +554,6 @@ body.screen-locked {
   #tree-screen .gift-row > .gift { width:100%; height:42px; min-height:42px; border-radius:14px; border:1px solid #f4c8ffd0; background:#21103ef2; box-shadow:0 4px 16px #13051fba; }
   #tree-screen .gift-row > .gift .gift-label { width:100%; height:100%; padding:0 8px; font-size:12px; font-weight:600; line-height:1.1; white-space:nowrap; }
 }
+@media (max-width: 700px) {
+  #tree-screen .gift-row > .gift .gift-label { position:static; top:auto; left:auto; transform:none; width:100%; max-width:none; white-space:nowrap; text-align:center; font-size:12px; }
+}
