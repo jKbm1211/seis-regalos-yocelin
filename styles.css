@@ -557,3 +557,7 @@ body.screen-locked {
 @media (max-width: 700px) {
   #tree-screen .gift-row > .gift .gift-label { position:static; top:auto; left:auto; transform:none; width:100%; max-width:none; white-space:nowrap; text-align:center; font-size:12px; }
 }
+
+
+/* Mobile gift scenes remain centered in normal flow. */
+@media (max-width: 700px) { #gift-screen .gift-scene { position: relative !important; inset: auto !important; box-sizing: border-box; } }
